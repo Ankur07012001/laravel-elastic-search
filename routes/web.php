@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    // Article::createIndex();
+    // Article::createIndex(); 
 
     Article::putMapping($ignoreConflicts = true);
 
@@ -26,6 +26,5 @@ Route::get('/', function () {
 
 Route::get('/search', function () {
     $article = Article::searchByQuery(['match' => ['title' => 'Mr.']]);
-
     return $article;
 });
