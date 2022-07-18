@@ -2,5 +2,5 @@ projectKey=laravel-elastic-search
 serverUrl=https://quality.growexx.com
 serverVersion=8.9.6.50800
 dashboardUrl=https://quality.growexx.com/dashboard?id=laravel-elastic-search
-ceTaskId=AYIBfflSqsoXjOebMDOP
-ceTaskUrl=https://quality.growexx.com/api/ce/task?id=AYIBfflSqsoXjOebMDOP
+ceTaskId=AYIPrzswqsoXjOebMDPD
+ceTaskUrl=https://quality.growexx.com/api/ce/task?id=AYIPrzswqsoXjOebMDPD
